@@ -23,7 +23,8 @@ button {
     margin-bottom: 20px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
     transition: transform 0.3s ease;
-    
+    border: 1px solid lightgray;
+
 }
 
 .card:hover {
