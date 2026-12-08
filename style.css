@@ -1,0 +1,17 @@
+body {
+    background-color:aliceblue;
+    color: blue;
+    font-family: Arial;
+    font-size: 30px;
+    text-align: center;
+    line-height: 70px;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    cursor: pointed;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 25px;
+}   
