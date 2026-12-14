@@ -31,3 +31,6 @@ button {
     transform: translatey(-5px);
 
 }
+.cards-container {
+    display: flex;
+}
